@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Importar Datos en CSV</title>
+</head>
+<body>
+
+  <h1>Importar Datos en formato CSV</h1>
+
+  <form th:action="@{/importar-csv}" method="post" enctype="multipart/form-data">
+    
+    <input type="file" name="archivo" accept=".csv" required>
+    
+    <button type="submit">Cargar Archivo</button>
+    
+  </form>
+
+</body>
+</html>
+
